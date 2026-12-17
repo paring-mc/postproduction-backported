@@ -17,5 +17,6 @@ public class CreateLogisticsBackportClient {
 
     private static void clientInit(final FMLClientSetupEvent event) {
         ExtraPartialModels.init();
+        PonderIndex.register();
     }
 }
