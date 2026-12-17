@@ -1,6 +1,7 @@
 package moe.paring.createlogisticsbackport;
 
 import moe.paring.createlogisticsbackport.polyfill.behaviour.ValueSettingsClient2;
+import moe.paring.createlogisticsbackport.ponder.PonderIndex;
 import moe.paring.createlogisticsbackport.registry.ExtraPartialModels;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
